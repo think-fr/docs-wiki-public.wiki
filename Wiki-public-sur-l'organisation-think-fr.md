@@ -2,7 +2,7 @@
 
 ## Règle de nommage des projets
 
-`<domaine>[-<usage|catégorie>]-<projet>[-public]`
+Nom de projet: `think-fr/<domaine>[-<usage|catégorie>]-<projet>[-public]`
 
 domaines référencés:
 
