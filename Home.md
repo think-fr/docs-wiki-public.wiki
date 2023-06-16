@@ -7,5 +7,7 @@ Nom de projet: `think-fr/<domaine>[-<usage|catégorie>]-<projet>[-public]`
 domaines référencés:
 
 * `docs` : pour toute la documentation, présentation...
+* `tools` : pour différents outillages, scripts...
+* `tests` : pour des dépôt temporaires ou sans certitudes
 
 
