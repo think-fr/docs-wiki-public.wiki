@@ -9,5 +9,6 @@ domaines référencés:
 * `docs` : pour toute la documentation, présentation...
 * `tools` : pour différents outillages, scripts...
 * `tests` : pour des dépôt temporaires ou sans certitudes
+* `projects`: pour une gestion de projet, backlog notamment
 
 
