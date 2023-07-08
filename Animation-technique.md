@@ -11,7 +11,7 @@ Un animateur technique peut proposer un sujet de la même façon qu'un collabora
 
 ## Comment proposer un sujet?
 
-* il faut avoir un compte github membre de l'organisation `think-fr`
+* il faut avoir un compte github membre de l'organisation `think-fr`: [accès au github](/Accès-au-github-Think)
 * créer un ticket dans le [dépôt dédié à l'animation technique](https://github.com/think-fr/projects-technical-facilitation/issues) avec les éléments nécessaires (template à créer):
   * thématique
   * format, en fonction de celui-ci il y aura certainement des éléments supplémentaires demandés
